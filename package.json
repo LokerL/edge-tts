@@ -8,6 +8,8 @@
     "dev": "rimraf dist && vite",
     "debug": "rimraf dist && vite -- --dsb-debug",
     "build": "rimraf dist && vite build",
+    "format": "prettier --write --cache .",
+    "format-check": "prettier --check --cache .",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "postinstall": "npx simple-git-hooks && electron-builder install-app-deps"
@@ -29,6 +31,7 @@
     "electron-builder": "26.0.12",
     "eslint": "9.39.1",
     "lint-staged": "16.2.7",
+    "prettier": "3.7.4",
     "rimraf": "6.1.2",
     "simple-git-hooks": "2.13.1",
     "typescript": "5.9.3",

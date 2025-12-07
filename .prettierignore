@@ -1,0 +1,15 @@
+dist
+pnpm-lock.yaml
+CHANGELOG*.md
+node_modules
+.vscode
+.idea
+.DS_Store
+.git
+.gitignore
+.npmrc
+.prettierrc
+.prettierignore
+.eslintrc.js
+.eslintignore
+.eslintrc.js
