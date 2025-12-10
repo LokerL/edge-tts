@@ -30,6 +30,8 @@ import { AppService } from './app.service'
 
         win.loadURL(URL)
 
+        isDev && win.webContents.openDevTools({ mode: 'detach' })
+
         return { win }
       },
     }),
