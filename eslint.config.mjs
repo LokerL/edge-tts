@@ -11,4 +11,7 @@ export default lightwing({
     'js_test',
     'local-data',
   ],
+  rules: {
+    'no-unused-vars': 'off',
+  },
 })
